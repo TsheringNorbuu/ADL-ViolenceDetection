@@ -1,0 +1,42 @@
+# Environments
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data (ML projects)
+data/
+datasets/
+RealLifeViolenceDataset/
+*.mp4
+*.avi
+*.mov
+
+# Model outputs
+checkpoints/
+*.pt
+*.pth
+
+# Logs
+logs/
+screenshots/
+
+# Images (be careful: this may block real project images too)
+*.png
+*.jpg
+
+# System / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archives
+*.zip
+*.tar
+*.gz
